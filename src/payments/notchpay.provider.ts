@@ -18,7 +18,7 @@ export class NotchPayProvider implements PaymentProvider {
   ): Promise<InitiatePaymentResult> {
     if (input.devise !== 'XAF' || !/^237\d{9}$/.test(input.telephone)) {
       throw new BadRequestException(
-        'Notch Pay attend un montant en XAF et un numéro camerounais international sans +.',
+        'Attention : Notch Pay attend un montant en XAF et un numéro camerounais international sans +.',
       );
     }
 
