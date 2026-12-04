@@ -3,6 +3,11 @@
 /node_modules
 /build
 
+#agents
+/.agents
+/.claude
+.AGENTS.md
+.CLAUDE.md
 # TypeScript build cache
 *.tsbuildinfo
 
