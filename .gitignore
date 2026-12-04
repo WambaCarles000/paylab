@@ -1,13 +1,13 @@
-# compiled output
+
 /dist
 /node_modules
 /build
 
 #agents
-/.agents
-/.claude
-.AGENTS.md
-.CLAUDE.md
+/.agents/
+/.claude/
+/AGENTS.md
+/CLAUDE.md
 # TypeScript build cache
 *.tsbuildinfo
 
